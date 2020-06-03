@@ -1,7 +1,7 @@
 # Installation of Ubuntu
 _________________________
 
-Login to aws console
+Login to AWS Console
 
 Click Services
 
@@ -84,4 +84,4 @@ Paste:
 
     ssh -i "xxxxxxxx.pem" ubuntu@ec2-xxx-xxx-xxx.xxxxxx.compute.amazonaws.com
 
-Now follow steps from [HNP](https://github.com/ehackify/hnp)
+Now follow steps from [HNP](https://github.com/ehackify/hnp) to install HNP
