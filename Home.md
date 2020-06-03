@@ -9,3 +9,5 @@
 [Deploying-Dionaea-on-a-Raspberry-Pi](https://github.com/ehackify/hnp/wiki/Deploying-Dionaea-on-a-Raspberry-Pi)
 
 [HNP Security](https://github.com/ehackify/hnp/wiki/HNP-Security)
+
+[Troubleshooting Snort and HNP](https://github.com/ehackify/hnp/wiki/Troubleshooting-Snort-and-HNP)
