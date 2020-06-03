@@ -1,6 +1,6 @@
 Support/Troubleshooting
 
-    HNP Troubleshooting Guide.
+    [    HNP Troubleshooting Guide](https://github.com/ehackify/hnp/wiki/HNP-Troubleshooting-Guide)
     Troubleshooting Snort and HNP
     Downtime Alerting via Email
 
