@@ -35,10 +35,10 @@ Click and select Create a new key pair
 
 ** Save this file in your mail as backup, if lost instance will not be able to access using ssh **
 
-###Your Ubuntu instance is ready to install HNP server
+Your Ubuntu instance is ready to install HNP server
 
 
-Accessing SSH
+# Accessing SSH
 _____________
 
 Login to AWS Console
