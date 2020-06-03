@@ -411,7 +411,7 @@ sudo supervisorctl restart hnp-uwsgi
 
 ## HNP Server fails to start after reboot
 
-- Ubuntu 16.04
+- Ubuntu 18.04
 It's likely mongodb isn't running after reboot.
 
 ```
