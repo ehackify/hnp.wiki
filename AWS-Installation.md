@@ -1,9 +1,9 @@
 ## Installation of Ubuntu
 _________________________
 
-Login to AWS Console
+1. Login to AWS Console
 
-Click Services
+2. Click Services
 
 Click EC2
 
