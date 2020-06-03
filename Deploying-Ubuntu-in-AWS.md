@@ -30,8 +30,8 @@ _________________________
 + _Click_ Review and Launch
 
 + _Click and select_ Create a new key pair 
-	> type a Key pair name eg: ehackify
-		> click Download Key Pair 
+    _Type a Key pair name eg: ehackify_
+    _Click_ Download Key Pair 
 
 ### Save this file safe as backup, if lost instance will not be able to access using ssh !!!
 
