@@ -1,19 +1,19 @@
 ## Installation of Ubuntu
 _________________________
 
-+Login to AWS Console
++  Login to AWS Console
 
-+_Click_ Services
++ _Click_ Services
 
-+_Click_ EC2
++ _Click_ EC2
 
-+_Click_ Instances
++ _Click_ Instances
 
-+_Click_ Launch Instance
++ _Click_ Launch Instance
 
-+_Click_ Select > Ubuntu Server 18.04 LTS (HVM), SSD Volume Type - ami-0b44050b2d893d5f7 (64-bit x86) / ami-0dc231c09aef801ea (64-bit Arm)
++ _Click_ Select > Ubuntu Server 18.04 LTS (HVM), SSD Volume Type - ami-0b44050b2d893d5f7 (64-bit x86) / ami-0dc231c09aef801ea (64-bit Arm)
 
-+_Click_ Next: Configure Instance Details > Add Storage > Next: Add Tags > Next: Configure Security Group > 
++ _Click_ Next: Configure Instance Details > Add Storage > Next: Add Tags > Next: Configure Security Group > 
 
 	_Click_ Add Rule 
 	_Fill_ Port Range > 80
@@ -27,13 +27,13 @@ _________________________
 	_Fill_ Port Range > 3000
   	_Change_ Source > Custom to Anywhere  
 	
-+_Click_ Review and Launch
++ _Click_ Review and Launch
 
-+_Click and select_ Create a new key pair 
++ _Click and select_ Create a new key pair 
 	> type a Key pair name eg: ehackify
 		> click Download Key Pair 
 
-### ** Save this file in your mail as backup, if lost instance will not be able to access using ssh !!!**
+### Save this file in your mail as backup, if lost instance will not be able to access using ssh !!!
 
 Your Ubuntu instance is ready to install HNP server
 
@@ -41,15 +41,15 @@ Your Ubuntu instance is ready to install HNP server
 ## Accessing SSH
 _____________
 
-+Login to AWS Console
++ Login to AWS Console
 
-+_Click_ Services
++ _Click_ Services
 
-+_Click_ EC2
++ _Click_ EC2
 
-+_Click_ Instances
++ _Click_ Instances
 
-+_Click_ Connect
++ _Click_ Connect
 
 
 _To access your instance:_
