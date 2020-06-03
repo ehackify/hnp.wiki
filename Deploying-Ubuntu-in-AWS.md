@@ -33,7 +33,7 @@ _________________________
 	> type a Key pair name eg: ehackify
 		> click Download Key Pair 
 
-### Save this file in your mail as backup, if lost instance will not be able to access using ssh !!!
+### Save this file safe as backup, if lost instance will not be able to access using ssh !!!
 
 Your Ubuntu instance is ready to install HNP server
 
