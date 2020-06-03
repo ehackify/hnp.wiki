@@ -1,4 +1,4 @@
-# Installation of Ubuntu
+## Installation of Ubuntu
 _________________________
 
 Login to AWS Console
@@ -38,7 +38,7 @@ Click and select Create a new key pair
 Your Ubuntu instance is ready to install HNP server
 
 
-# Accessing SSH
+## Accessing SSH
 _____________
 
 Login to AWS Console
